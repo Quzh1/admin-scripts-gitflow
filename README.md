@@ -12,3 +12,6 @@ Organiser le travail d'une équipe qui développe des scripts d'administration s
 - release/* : préparation des versions
 
 Ajout d'une fonctionnalité de sauvegarde Bash dans le dossier scripts.
+
+## Pull Request
+Cette modification sert à démontrer le fonctionnement d'une Pull Request dans un workflow professionnel.

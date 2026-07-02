@@ -1,3 +1,5 @@
 ﻿# Fichier de conflit
 
-Status: VERSION DEVELOP
+Status: CONFLIT RESOLU
+
+J'ai choisi une version propre après comparaison entre la branche develop et la branche feature/conflict-demo.

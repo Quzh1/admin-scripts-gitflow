@@ -1,0 +1,10 @@
+#!/bin/sh
+echo "Verification avant commit..."
+
+if grep -r "password" . --exclude-dir=.git --exclude-dir=.githooks; then
+  echo "Erreur : mot sensible detecte"
+  exit 1
+fi
+
+echo "Verification OK"
+exit 0

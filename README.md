@@ -10,3 +10,5 @@ Organiser le travail d'une équipe qui développe des scripts d'administration s
 - develop : intégration
 - feature/* : nouvelles fonctionnalités
 - release/* : préparation des versions
+
+Ajout d'une fonctionnalité de sauvegarde Bash dans le dossier scripts.
